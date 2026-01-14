@@ -1,0 +1,287 @@
+/* Activities design system - Beige & Brown Theme */
+:root {
+    --bg-warm: #fdf6ed;
+    /* Very light warm beige */
+    --beige-light: #f5e6d3;
+    /* Soft beige */
+    --beige-medium: #d8c3ae;
+    /* Muted tan */
+    --brown-soft: #b08968;
+    /* Warm brown */
+    --brown-dark: #6b4f3a;
+    /* Deep brown for text */
+    --cream: #fffaf5;
+    /* Card background */
+    --shadow: 0 10px 30px rgba(107, 79, 58, 0.1);
+    --radius: 20px;
+}
+
+.activity-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(107, 79, 58, 0.4);
+    /* Brownish semi-transparent */
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    backdrop-filter: blur(8px);
+}
+
+.activity-container {
+    background: var(--bg-warm);
+    width: 95vw;
+    /* Increased width */
+    max-width: 1200px;
+    /* Increased max-width */
+    height: 95vh;
+    /* Increased height */
+    border-radius: 30px;
+    box-shadow: 0 30px 60px rgba(107, 79, 58, 0.2);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    /* overflow: hidden; Removed to allow natural expansion */
+    border: 6px solid var(--beige-medium);
+}
+
+.activity-header {
+    padding: 20px 30px;
+    background: var(--beige-light);
+    border-bottom: 3px solid var(--beige-medium);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.activity-close {
+    background: var(--beige-medium);
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 24px;
+    color: var(--brown-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.activity-close:hover {
+    transform: rotate(90deg) scale(1.1);
+    background: var(--brown-soft);
+    color: white;
+}
+
+/* Modal Body */
+.activity-body {
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    /* Changed from hidden to auto for scrolling */
+    background: var(--bg-warm);
+    padding-bottom: 20px;
+}
+
+/* Base class for ALL activity components to ensure they fill the modal */
+.activity-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+/* Common UI Elements */
+.card-grid {
+    display: grid;
+    gap: 15px;
+    justify-content: center;
+}
+
+.calm-card {
+    background: var(--cream);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 3px solid transparent;
+}
+
+.calm-card:hover {
+    transform: translateY(-5px);
+}
+
+.calm-card.active {
+    border-color: var(--sage);
+    background: white;
+}
+
+.calm-button {
+    background: var(--blue);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: var(--shadow);
+}
+
+.calm-button:active {
+    transform: scale(0.95);
+}
+
+/* Animations */
+@keyframes softPulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes softGlow {
+    0% {
+        box-shadow: 0 0 5px rgba(176, 137, 104, 0.2);
+    }
+
+    50% {
+        box-shadow: 0 0 20px rgba(176, 137, 104, 0.4);
+    }
+
+    100% {
+        box-shadow: 0 0 5px rgba(176, 137, 104, 0.2);
+    }
+}
+
+.glow-animation {
+    animation: softGlow 2s infinite;
+}
+
+.pulse-animation {
+    animation: softPulse 0.5s ease-out;
+}
+
+/* Sentence Strip for PECS */
+.sentence-strip {
+    width: 100%;
+    height: 80px;
+    background: var(--beige);
+    border-radius: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+}
+
+.strip-card {
+    height: 60px;
+    width: 60px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Routine Grid Styles */
+.routine-grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.routine-section-card {
+    padding: 25px;
+    border-radius: 25px;
+    background-color: #ead3b8;
+    /* Dark Beige */
+    box-shadow: 0 10px 30px rgba(107, 79, 58, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    transition: all 0.3s ease;
+    border: 2px solid #d8c3ae;
+    min-height: 250px;
+}
+
+.routine-section-card:hover {
+    transform: translateY(-5px);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.05);
+    padding-bottom: 10px;
+}
+
+.section-emoji {
+    font-size: 1.8rem;
+}
+
+.section-header h4 {
+    margin: 0;
+    color: var(--brown-dark);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.section-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.routine-line {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--brown-dark);
+    padding-left: 10px;
+    border-left: 3px solid rgba(0, 0, 0, 0.1);
+}
+
+.full-screen-sensory {
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+}

@@ -1,0 +1,335 @@
+.progress-page {
+    padding: 0;
+    max-width: 100%;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Force extreme left alignment by overriding dashboard styles */
+.progress-page .dashboard-header {
+    display: flex !important;
+    padding: 15px 10px !important;
+    justify-content: space-between !important;
+    max-width: 100% !important;
+}
+
+.progress-page .header-left {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    align-items: flex-start !important;
+    justify-self: flex-start !important;
+}
+
+.progress-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 20px;
+    background: rgba(255, 246, 235, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 26px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(107, 79, 58, 0.08);
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.left-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100%;
+}
+
+.calendar-section {
+    background: #fffdfa;
+    padding: 15px;
+    border-radius: 20px;
+    height: fit-content;
+    border: 1px solid #ead3b8;
+}
+
+.calendar-section h3 {
+    margin-top: 0;
+    color: #6b4f3a;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.custom-calendar {
+    width: 100% !important;
+    border: none !important;
+    background: transparent !important;
+    font-family: inherit !important;
+    font-size: 0.85rem !important;
+}
+
+/* Custom Calendar Styling */
+.react-calendar__tile--active {
+    background: #b08968 !important;
+    color: white !important;
+    border-radius: 8px;
+}
+
+.react-calendar__tile--now {
+    background: #ead3b844 !important;
+    border-radius: 8px;
+}
+
+/* Stats Cards Styling */
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.stat-card {
+    background: #fffdfa;
+    padding: 15px;
+    border-radius: 18px;
+    border: 1px solid #ead3b8;
+    text-align: center;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.75rem;
+    color: #8b6a4f;
+    font-weight: 600;
+    margin-bottom: 5px;
+    letter-spacing: 0.5px;
+}
+
+.stat-value {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #6b4f3a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.emoji {
+    font-size: 1.2rem;
+}
+
+/* Tips Section Styling */
+.tips-section {
+    flex: none;
+    overflow-y: visible;
+}
+
+.section-title {
+    color: #6b4f3a;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.tips-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tip-card {
+    padding: 10px 12px;
+    border-radius: 14px;
+    border-left: 4px solid;
+}
+
+.tip-card h4 {
+    margin: 0 0 3px 0;
+    color: #6b4f3a;
+    font-size: 0.9rem;
+}
+
+.tip-card p {
+    margin: 0;
+    color: #8b6a4f;
+    font-size: 0.8rem;
+    line-height: 1.3;
+}
+
+.tip-card.orange {
+    background: #fff8f0;
+    border-left-color: #fca311;
+}
+
+.tip-card.red {
+    background: #fff0f0;
+    border-left-color: #ef476f;
+}
+
+.tip-card.coral {
+    background: #fff5f5;
+    border-left-color: #ff9f1c;
+}
+
+/* Details Section */
+.details-section {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+
+.details-section h2 {
+    margin-top: 0;
+    color: #6b4f3a;
+    border-bottom: 2px solid #ead3b8;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.section-block {
+    margin-bottom: 20px;
+    background: #fffdfa;
+    padding: 15px;
+    border-radius: 20px;
+    border: 1px solid #ead3b8;
+}
+
+.section-block h3 {
+    color: #6b4f3a;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+
+.add-achievement {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.add-achievement input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 2px solid #ead3b8;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    background: #fffcf9;
+    color: #6b4f3a;
+}
+
+.add-achievement input:focus {
+    border-color: #b08968;
+    outline: none;
+}
+
+.add-achievement button {
+    padding: 0 15px;
+    background: #b08968;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    background: #6c5ce7;
+    /* Purple from image */
+}
+
+.add-achievement button:hover {
+    background: #8b6a4f;
+    transform: translateY(-1px);
+}
+
+.achievement-list {
+    list-style: none;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.achievement-list li {
+    background: #fff2e3;
+    margin-bottom: 8px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #6b4f3a;
+    font-size: 0.9rem;
+    border: 1px solid rgba(176, 137, 104, 0.1);
+}
+
+.activity-history-list {
+    list-style: none;
+    padding: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* Activity List Styling */
+.activity-item {
+    padding: 12px 0;
+    margin-bottom: 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-item.status-completed span.activity-name {
+    color: #00b894;
+    /* Green */
+    font-weight: 600;
+}
+
+.activity-item.status-pending span.activity-name {
+    color: #636e72;
+    /* Grey */
+    font-weight: 400;
+}
+
+.check-icon {
+    font-size: 1.1rem;
+    color: #00b894;
+    /* Ensure checkmark is also green */
+}
+
+.empty-text {
+    color: #b2bec3;
+    font-style: italic;
+    font-size: 0.85rem;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #e74c3c;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0 5px;
+    line-height: 1;
+}
+
+/* Custom Scrollbar for inner lists */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ead3b8;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b08968;
+}

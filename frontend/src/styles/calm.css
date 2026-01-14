@@ -1,0 +1,132 @@
+.calm-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.calm-section {
+    margin-bottom: 4rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--color-text-main);
+}
+
+/* Emotion Buttons */
+.emotion-grid {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.emotion-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--color-bg-card);
+    border: 2px solid transparent;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    min-width: 120px;
+    transition: all 0.2s;
+    box-shadow: var(--shadow-soft);
+}
+
+.emotion-btn:hover,
+.emotion-btn.active {
+    border-color: var(--color-primary);
+    transform: scale(1.05);
+    background-color: #FFFDF5;
+}
+
+.emotion-emoji {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.emotion-label {
+    font-weight: 500;
+    color: var(--color-text-main);
+}
+
+/* Breathing Circle */
+.breathing-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    position: relative;
+}
+
+.breathing-circle {
+    width: 150px;
+    height: 150px;
+    background-color: #A8B5A3;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    box-shadow: 0 0 40px rgba(168, 181, 163, 0.4);
+    animation: breathe 8s infinite ease-in-out;
+}
+
+@keyframes breathe {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+
+    50% {
+        transform: scale(1.8);
+        opacity: 1;
+    }
+}
+
+.breathing-text {
+    position: absolute;
+    bottom: 0;
+    font-size: 1.2rem;
+    color: var(--color-text-light);
+}
+
+/* Audio Controls */
+.audio-grid {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.audio-card {
+    background: var(--color-bg-card);
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-soft);
+    width: 250px;
+}
+
+.play-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    color: white;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem auto;
+    transition: background-color 0.2s;
+}
+
+.play-btn:hover {
+    background-color: var(--color-primary-dark);
+}
